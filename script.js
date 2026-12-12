@@ -92,7 +92,7 @@ function applyContent() {
   }
 
   // UPDATE DOCUMENT TITLE
-  document.title = `${SITE_CONTENT.artistName} — AFTER HOURS / DIGITAL EDITION`;
+  document.title = `MY SPACE`;
 }
 
 /* =========================================================
