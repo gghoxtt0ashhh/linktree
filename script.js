@@ -7,13 +7,16 @@ const SITE_CONTENT = {
 
   // LATEST TRANSMISSION
   latestVideo: {
+    title: "NEW VIDEO",
 
-    title: "HOW TO 2000'S POP",
-
-    url: "https://youtu.be/lM-Oefrre5M?si=qKxEgRzfhhWbp7u0",
+    url: "https://youtu.be/sypJqHzPItM",
 
     thumbnail:
-      "https://i.ytimg.com/vi/lM-Oefrre5M/hqdefault.jpg",
+      "https://i.ytimg.com/vi/sypJqHzPItM/hqdefault.jpg",
+
+    alt: "Thumbnail for the latest Elliot video",
+
+    id: "YOUTUBE / NEW VIDEO",
   },
 
   // SOCIAL MEDIA LINKS
@@ -148,9 +151,7 @@ function setupEntranceEffects() {
       });
     },
 
-    {
-      threshold: 0.12,
-    },
+    { threshold: 0.12 },
   );
 
   targets.forEach((target) => {
