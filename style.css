@@ -148,8 +148,9 @@ a {
   background: var(--red);
   display: inline-block;
 }
-h1 {
-  font-size: clamp(112px, 22.4vw, 320px);
+/* HERO TITLE — MAIN SIZE */
+.hero h1 {
+  font-size: clamp(100px, 14vw, 200px);
   line-height: 0.72;
   letter-spacing: -0.105em;
   margin: 0 0 32px -0.035em;
@@ -193,7 +194,6 @@ h1 {
 
 .section-block {
   padding: 100px 0 112px;
-  border-top: 1px solid var(--line);
 }
 .section-heading {
   display: flex;
@@ -539,8 +539,9 @@ h1 {
   .hero-side-note {
     font-size: 7px;
   }
-  h1 {
-    font-size: clamp(82px, 22vw, 160px);
+  /* HERO TITLE — MOBILE */
+  .hero h1 {
+    font-size: clamp(65px, 17vw, 125px);
     margin-left: -0.06em;
     margin-bottom: 25px;
   }
@@ -721,8 +722,9 @@ h1 {
     padding: 45px 0 35px;
   }
 
-  h1 {
-    font-size: clamp(100px, 17vw, 240px);
+  /* HERO TITLE — DESKTOP */
+  .hero h1 {
+    font-size: clamp(90px, 15vw, 210px);
     margin-bottom: 26px;
   }
 
