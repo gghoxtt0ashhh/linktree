@@ -17,7 +17,7 @@
     />
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
-    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon" />
   </head>
   <body>
     <div class="noise" aria-hidden="true"></div>
@@ -67,57 +67,132 @@
           </div>
         </section>
 
-        <section
-          class="transmission section-block"
-          id="latest"
-          aria-labelledby="transmission-heading"
-        >
-          <div class="section-heading">
-            <div>
-              <h2 id="transmission-heading">LATEST <span>VIDEOS</span></h2>
-            </div>
-          </div>
+        
+<!--
+     FEATURED VIDEO: HOW TO AMBIENT
 
-          <a
-            class="feature-link"
-            id="video-link"
-            href="https://youtu.be/lM-Oefrre5M?si=VScvBrgl4VZS7dBh"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Watch How to 2000's Pop on YouTube"
-          >
-            <div class="feature-image-wrap">
-              <img
-                id="video-thumbnail"
-                src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1800&q=85"
-                alt="Dark nighttime city skyline with scattered lights"
-                loading="lazy"
-              />
-              <div class="image-overlay"></div>
-              <div class="image-topline">
-                <span>YOUTUBE / NEW VIDEO</span>
-              </div>
-              <div class="image-bottomline">
-                <span class="play-symbol">↗</span><span>OPEN TRANSMISSION</span>
-              </div>
-              <span class="image-crosshair crosshair-one" aria-hidden="true"
-                >+</span
-              >
-              <span class="image-crosshair crosshair-two" aria-hidden="true"
-                >+</span
-              >
-            </div>
-            <div class="feature-caption">
-              <div>
-                <p class="caption-kicker">LATEST UPLOAD</p>
-                <h3 id="video-title">HOW TO 2000'S POP</h3>
-              </div>
-              <div class="watch-link">
-                <span>WATCH</span><span class="watch-arrow">↗</span>
-              </div>
-            </div>
-          </a>
-        </section>
+     PARA ATIVAR:
+     Remova o início e o final deste bloco.
+
+     PARA DESATIVAR:
+     Coloque novamente os comentários. -->
+
+
+<!-- <section
+  class="transmission section-block"
+  id="featured-video"
+  aria-labelledby="featured-video-heading"
+>
+  <div class="section-heading">
+    <div>
+      <p class="caption-kicker">LATEST TRANSMISSION / 01</p>
+      <h2 id="featured-video-heading">LATEST <span>VIDEO</span></h2>
+    </div>
+  </div>
+
+  <a
+    class="feature-link"
+    id="featured-video-link"
+    href="#"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <div class="feature-image-wrap">
+      <img
+        id="featured-video-thumbnail"
+        src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1800&q=85"
+        alt="Atmospheric nighttime city lights"
+        loading="lazy"
+      />
+
+      <div class="image-overlay"></div>
+
+      <div class="image-topline">
+        <span id="featured-video-id">YOUTUBE / UPCOMING VIDEO</span>
+      </div>
+
+      <div class="image-bottomline">
+        <span class="play-symbol">↗</span>
+        <span>OPEN TRANSMISSION</span>
+      </div>
+
+      <span class="image-crosshair crosshair-one" aria-hidden="true">+</span>
+      <span class="image-crosshair crosshair-two" aria-hidden="true">+</span>
+    </div>
+
+    <div class="feature-caption">
+      <div>
+        <p class="caption-kicker">LATEST UPLOAD</p>
+        <h3 id="featured-video-title">HOW TO AMBIENT</h3>
+      </div>
+
+      <div class="watch-link">
+        <span>WATCH</span>
+        <span class="watch-arrow">↗</span>
+      </div>
+    </div>
+  </a>
+</section> -->
+
+<!-- PREVIOUS VIDEO: HOW TO 2000'S POP-->
+
+<section
+  class="transmission section-block previous-transmission"
+  id="previous-video"
+  aria-labelledby="previous-video-heading"
+>
+  <div class="section-heading">
+    <div>
+      <p class="caption-kicker">PREVIOUS TRANSMISSION / 02</p>
+      <h2 id="previous-video-heading">PREVIOUS <span>VIDEO</span></h2>
+    </div>
+  </div>
+
+  <a
+    class="feature-link previous-video-link"
+    id="previous-video-link"
+    href="https://youtu.be/lM-Oefrre5M"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Watch How to 2000's Pop on YouTube"
+  >
+    <div class="feature-image-wrap">
+      <img
+        id="previous-video-thumbnail"
+        src="https://i.ytimg.com/vi/lM-Oefrre5M/hqdefault.jpg"
+        alt="How to 2000's Pop video thumbnail"
+        loading="lazy"
+      />
+
+      <div class="image-overlay"></div>
+
+      <div class="image-topline">
+        <span id="previous-video-id">YOUTUBE / PREVIOUS VIDEO</span>
+      </div>
+
+      <div class="image-bottomline">
+        <span class="play-symbol">↗</span>
+        <span>OPEN TRANSMISSION</span>
+      </div>
+
+      <span class="image-crosshair crosshair-one" aria-hidden="true">+</span>
+      <span class="image-crosshair crosshair-two" aria-hidden="true">+</span>
+    </div>
+
+    <div class="feature-caption">
+      <div>
+        <p class="caption-kicker">PREVIOUS UPLOAD</p>
+        <h3 id="previous-video-title">HOW TO 2000'S POP</h3>
+      </div>
+
+      <div class="watch-link">
+        <span>WATCH</span>
+        <span class="watch-arrow">↗</span>
+      </div>
+    </div>
+  </a>
+</section>
+
 
         <section
           class="social section-block"
