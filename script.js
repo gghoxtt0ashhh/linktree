@@ -10,10 +10,10 @@ const SITE_CONTENT = {
   // FEATURED VIDEO: HOW TO AMBIENT
   featuredVideo: {
     title: "HOW TO AMBIENT",
-    url: "#",
+    url: "https://youtu.be/sypJqHzPItM?si=5KVbLNslT2PtjuOr",
     thumbnail:
-      "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1800&q=85",
-    alt: "Atmospheric nighttime city lights",
+      "https://img.youtube.com/vi/sypJqHzPItM/hqdefault.jpg",
+    alt: "How to Ambient video thumbnail",
     id: "YOUTUBE / UPCOMING VIDEO",
   },
 
